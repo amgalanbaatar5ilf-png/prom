@@ -1,0 +1,1753 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Ankhmaa — A Night to Remember | Prom Invitation & Love Letter</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, Caveat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serifHeading: ['"Playfair Display"', 'Georgia', 'serif'],
+            serifBody: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sansBody: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            script: ['"Caveat"', 'cursive'],
+          },
+          colors: {
+            twilight: '#0b132b',
+            twilightDeep: '#14213d',
+            skyMist: '#a2c4e8',
+            periwinkle: '#dbeafe',
+            creamPaper: '#fdfbf7',
+            creamEdge: '#f4ede1',
+            champagne: '#d4af37',
+            champagneLight: '#f3e5ab',
+            roseAccent: '#e11d48',
+            roseSoft: '#fda4af',
+            ink: '#1e1b18',
+            inkMuted: '#575049',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* =========================================================================
+       TWILIGHT MIDNIGHT NAVY, SKY-BLUE MIST & CHAMPAGNE GOLD LUXURY THEME
+       ========================================================================= */
+    body {
+      background:
+        radial-gradient(circle at 12% 10%, rgba(162, 196, 232, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 88% 16%, rgba(225, 29, 72, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 50% 52%, rgba(212, 175, 55, 0.09) 0%, transparent 56%),
+        linear-gradient(180deg, #0b132b 0%, #101b38 35%, #14213d 70%, #0b132b 100%);
+      color: #f8fafc;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Glassmorphic Twilight Cards */
+    .twilight-card {
+      background: linear-gradient(145deg, rgba(20, 33, 61, 0.78) 0%, rgba(11, 19, 43, 0.9) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(162, 196, 232, 0.26);
+      box-shadow:
+        0 22px 48px -14px rgba(4, 8, 20, 0.82),
+        inset 0 1px 0 rgba(219, 234, 254, 0.14);
+    }
+
+    .twilight-card-hover {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .twilight-card-hover:hover {
+      transform: translateY(-5px);
+      border-color: rgba(212, 175, 55, 0.58);
+      box-shadow:
+        0 26px 52px -12px rgba(4, 8, 20, 0.92),
+        0 0 28px rgba(162, 196, 232, 0.18);
+    }
+
+    /* Champagne Gold & Sky Mist Text */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #fffbeb 0%, #f3e5ab 42%, #d4af37 78%, #b88928 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.45) 35%, rgba(162, 196, 232, 0.45) 65%, transparent 100%);
+    }
+
+    .gold-divider-dark {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(212, 175, 55, 0.6) 50%, transparent 100%);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-on-scroll.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================================
+       POLAROID & FILM-STRIP GALLERY CARDS ("OUR MEMORIES")
+       ========================================================================= */
+    .polaroid-card {
+      background: linear-gradient(180deg, #fdfbf7 0%, #f5efe4 100%);
+      border-radius: 14px;
+      padding: 14px 14px 18px 14px;
+      box-shadow:
+        0 22px 44px -12px rgba(3, 6, 16, 0.85),
+        0 0 0 1px rgba(212, 175, 55, 0.52),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+    }
+
+    .polaroid-card:hover {
+      transform: translateY(-7px) rotate(0deg) scale(1.015) !important;
+      box-shadow:
+        0 28px 56px -12px rgba(3, 6, 16, 0.92),
+        0 0 32px rgba(212, 175, 55, 0.28),
+        0 0 0 1.5px rgba(212, 175, 55, 0.85);
+      z-index: 15;
+    }
+
+    .film-sprockets {
+      background-image: radial-gradient(circle, rgba(20, 33, 61, 0.24) 2px, transparent 2.5px);
+      background-size: 16px 8px;
+      height: 8px;
+      width: 100%;
+    }
+
+    .polaroid-photo-box {
+      position: relative;
+      aspect-ratio: 4 / 4.3;
+      background: linear-gradient(135deg, #0b132b 0%, #14213d 100%);
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+    }
+
+    /* =========================================================================
+       ORNATE GOLD-CLIPPED SIDE KEEPSAKE PORTRAIT FRAME
+       ========================================================================= */
+    .keepsake-frame {
+      background: linear-gradient(180deg, #fdfbf7 0%, #f5ede0 100%);
+      border-radius: 18px;
+      padding: 18px 18px 22px 18px;
+      border: 2px solid rgba(212, 175, 55, 0.72);
+      box-shadow:
+        0 28px 60px -14px rgba(3, 6, 16, 0.9),
+        0 0 36px rgba(212, 175, 55, 0.22),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.92);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+    }
+
+    .keepsake-frame:hover {
+      transform: translateY(-4px);
+      box-shadow:
+        0 34px 66px -14px rgba(3, 6, 16, 0.94),
+        0 0 44px rgba(212, 175, 55, 0.32);
+    }
+
+    .gold-clip {
+      width: 34px;
+      height: 54px;
+      border: 3px solid #d4af37;
+      border-radius: 18px;
+      box-shadow:
+        0 6px 14px rgba(0, 0, 0, 0.38),
+        inset 0 1px 2px rgba(255, 251, 235, 0.85);
+      position: relative;
+      background: linear-gradient(135deg, rgba(243, 229, 171, 0.28), rgba(184, 137, 40, 0.16));
+    }
+
+    .gold-clip::after {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border: 2px solid #b88928;
+      border-radius: 12px;
+    }
+
+    .keepsake-photo-box {
+      position: relative;
+      aspect-ratio: 4 / 4.6;
+      background: linear-gradient(145deg, #0b132b 0%, #14213d 100%);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid rgba(212, 175, 55, 0.55);
+    }
+
+    .inline-editable:focus {
+      outline: none;
+      background-color: rgba(212, 175, 55, 0.2);
+      border-radius: 6px;
+    }
+
+    /* =========================================================================
+       3D WAX-SEALED ENVELOPE & WARM CREAM STATIONERY
+       ========================================================================= */
+    .paper-texture {
+      background-color: #fdfbf7;
+      background-image:
+        radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 0),
+        radial-gradient(rgba(225, 29, 72, 0.04) 1px, transparent 0);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+
+    .envelope-stage {
+      perspective: 1400px;
+    }
+
+    .envelope-wrapper {
+      position: relative;
+      width: min(90vw, 440px);
+      height: min(60vw, 285px);
+      margin: 0 auto;
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+      transform-style: preserve-3d;
+      cursor: pointer;
+    }
+
+    .envelope-wrapper:hover:not(.is-open) {
+      transform: translateY(-6px) scale(1.015);
+    }
+
+    .envelope-back {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(145deg, #fdfbf7 0%, #efe6d8 100%);
+      border-radius: 16px;
+      box-shadow:
+        0 26px 56px -12px rgba(4, 8, 20, 0.86),
+        0 0 32px rgba(212, 175, 55, 0.2),
+        inset 0 0 0 1px rgba(212, 175, 55, 0.55);
+      z-index: 1;
+    }
+
+    .envelope-liner {
+      position: absolute;
+      inset: 7px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #7f1d32 0%, #4c111e 50%, #7f1d32 100%);
+      border: 1px dashed rgba(243, 229, 171, 0.7);
+      z-index: 2;
+    }
+
+    .envelope-peek-card {
+      position: absolute;
+      left: 7%;
+      right: 7%;
+      bottom: 8%;
+      height: 82%;
+      background: #fdfbf7;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(30, 27, 24, 0.14);
+      border: 1px solid rgba(212, 175, 55, 0.48);
+      z-index: 3;
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 20px;
+    }
+
+    .envelope-wrapper.is-open .envelope-peek-card {
+      transform: translateY(-48%);
+    }
+
+    .envelope-pocket-left {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #fcf9f2 0%, #efe5d5 100%);
+      clip-path: polygon(0 0, 52% 54%, 0 100%);
+      border-radius: 16px;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .envelope-pocket-right {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(225deg, #fcf9f2 0%, #ece1d0 100%);
+      clip-path: polygon(100% 0, 48% 54%, 100% 100%);
+      border-radius: 16px;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .envelope-pocket-bottom {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, #f3e9da 0%, #fdfbf7 100%);
+      clip-path: polygon(0 100%, 50% 47%, 100% 100%);
+      border-radius: 16px;
+      z-index: 5;
+      filter: drop-shadow(0 -3px 6px rgba(30, 27, 24, 0.08));
+      pointer-events: none;
+    }
+
+    .envelope-frame {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      border: 1.5px solid rgba(212, 175, 55, 0.65);
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      background: linear-gradient(180deg, #fdfbf7 0%, #eee4d4 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1), z-index 0.2s linear 0.35s;
+      z-index: 7;
+      filter: drop-shadow(0 6px 12px rgba(30, 27, 24, 0.18));
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+    }
+
+    .envelope-wrapper.is-open .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 2;
+    }
+
+    /* Gold-Rimmed Crimson Wax Seal */
+    .wax-seal {
+      position: absolute;
+      top: 52%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 74px;
+      height: 74px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 32% 30%, #f43f5e 0%, #e11d48 52%, #881337 100%);
+      box-shadow:
+        0 10px 24px rgba(136, 19, 55, 0.55),
+        inset 0 2px 5px rgba(255, 228, 230, 0.45),
+        inset 0 -3px 6px rgba(76, 5, 25, 0.65);
+      border: 3px solid rgba(243, 229, 171, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9;
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .wax-seal::after {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border-radius: 9999px;
+      border: 1px solid rgba(243, 229, 171, 0.7);
+    }
+
+    .envelope-wrapper:hover:not(.is-open) .wax-seal {
+      transform: translate(-50%, -50%) scale(1.07);
+    }
+
+    .envelope-wrapper.is-open .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.75);
+      pointer-events: none;
+    }
+
+    .envelope-recipient {
+      position: absolute;
+      bottom: 10%;
+      left: 0;
+      right: 0;
+      text-align: center;
+      z-index: 8;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+
+    .envelope-wrapper.is-open .envelope-recipient {
+      opacity: 0;
+    }
+
+    .letter-container {
+      opacity: 0;
+      transform: translateY(28px) scale(0.98);
+      pointer-events: none;
+      transition:
+        opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .letter-container.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .stationery-border {
+      box-shadow:
+        0 30px 70px -15px rgba(4, 8, 20, 0.88),
+        0 0 42px rgba(212, 175, 55, 0.18);
+      border: 1.5px solid rgba(212, 175, 55, 0.62);
+    }
+
+    .stationery-inner-frame {
+      border: 1px solid rgba(212, 175, 55, 0.4);
+    }
+
+    /* Floating Golden Stardust & Sky Mist Particles */
+    @keyframes twinkleFloat {
+      0%, 100% {
+        opacity: 0.25;
+        transform: translateY(0px) scale(0.9);
+      }
+      50% {
+        opacity: 0.95;
+        transform: translateY(-16px) scale(1.15);
+      }
+    }
+
+    .star-particle {
+      animation: twinkleFloat var(--dur, 8s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+    }
+
+    .animations-paused .star-particle {
+      animation-play-state: paused !important;
+    }
+
+    #maybeBtn {
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+  </style>
+</head>
+<body class="relative selection:bg-champagne/30 selection:text-champagneLight">
+  <!-- Ambient Floating Golden Stardust Layer -->
+  <div id="ambientLayer" class="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true"></div>
+
+  <!-- Full-Screen Celebration Canvas (Rose Petals, Golden Confetti & Floating Hearts) -->
+  <canvas id="celebrationCanvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+
+  <!-- =========================================================================
+       STICKY GLASSMORPHIC TOP NAVIGATION BAR
+       ========================================================================= -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#0b132b]/82 border-b border-skyMist/20">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3" aria-label="Main Navigation">
+      <!-- Monogram Brand -->
+      <a href="#hero" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-8 h-8 rounded-full bg-gradient-to-br from-roseAccent to-[#9f1239] border border-champagne/80 flex items-center justify-center font-serifHeading font-bold text-champagneLight text-base shadow-sm group-hover:scale-105 transition-transform">
+          A
+        </span>
+        <span class="font-serifHeading text-lg sm:text-xl font-semibold tracking-wide text-white group-hover:text-champagneLight transition-colors">
+          For Ankhmaa
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden md:flex items-center gap-7 lg:gap-9 text-sm font-medium text-periwinkle/90">
+        <a href="#hero" class="hover:text-champagneLight transition-colors py-1">Welcome</a>
+        <a href="#events" class="hover:text-champagneLight transition-colors py-1">Event Details</a>
+        <a href="#memories" class="hover:text-champagneLight transition-colors py-1">Our Memories</a>
+        <a href="#letter" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-roseAccent/35 border border-champagne/50 text-champagneLight hover:bg-roseAccent/60 transition-all">
+          <span>Your Letter</span>
+          <span>💌</span>
+        </a>
+      </div>
+
+      <!-- Ambient Stardust Toggle -->
+      <div class="flex items-center gap-2">
+        <button
+          id="toggleAnimBtn"
+          type="button"
+          aria-pressed="true"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-white/5 text-periwinkle border border-skyMist/25 hover:border-champagne/60 hover:text-champagneLight transition-all cursor-pointer"
+          title="Toggle stardust sparkles"
+        >
+          <span id="animIcon" class="text-champagne text-xs">✦</span>
+          <span id="animLabel" class="hidden sm:inline">Stardust On</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Quick Navigation Bar -->
+    <div class="md:hidden border-t border-skyMist/15 px-4 py-2 flex items-center justify-between gap-3 overflow-x-auto text-xs font-medium text-periwinkle whitespace-nowrap">
+      <a href="#hero" class="hover:text-champagneLight py-1">Welcome</a>
+      <a href="#events" class="hover:text-champagneLight py-1">Event Details</a>
+      <a href="#memories" class="hover:text-champagneLight py-1">Our Memories</a>
+      <a href="#letter" class="text-champagneLight font-semibold py-1">Your Letter 💌</a>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- =========================================================================
+         1. HERO / WELCOME SECTION (#hero)
+         ========================================================================= -->
+    <section
+      id="hero"
+      class="min-h-[calc(100vh-76px)] flex flex-col items-center justify-center px-4 sm:px-6 py-14 sm:py-20 text-center relative"
+    >
+      <!-- Dreamy Sky-Blue & Champagne Bokeh Glow -->
+      <div class="absolute top-1/4 left-1/4 w-64 h-64 rounded-full bg-skyMist/15 blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-72 h-72 rounded-full bg-champagne/12 blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-3xl mx-auto relative">
+        <!-- Romantic Header Badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-skyMist/15 border border-champagne/45 text-champagneLight text-xs sm:text-sm tracking-[0.22em] uppercase font-semibold mb-6 shadow-sm">
+          <span>✦ PROM NIGHT INVITATION ✦</span>
+        </div>
+
+        <!-- Handwritten Lead-in -->
+        <p class="font-script text-4xl sm:text-5xl text-roseSoft mb-2">
+          A Magical Evening Just For You
+        </p>
+
+        <!-- Main Headline -->
+        <h1 class="font-serifHeading text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight gold-gradient-text mb-6 leading-[1.12]">
+          For Ankhmaa — A Night to Remember
+        </h1>
+
+        <!-- Warm Introductory Subtitle -->
+        <p class="font-serifBody text-lg sm:text-2xl text-periwinkle/95 leading-relaxed max-w-2xl mx-auto mb-10">
+          Step away from all the stress and take a breath—scroll through the evening’s highlights, relive some of my favorite memories with you, and open a personal letter waiting just for you at the end.
+        </p>
+
+        <!-- Two Smooth-Scroll CTA Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href="#events"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-champagneLight via-champagne to-[#b88928] text-twilight font-semibold text-sm sm:text-base shadow-lg shadow-champagne/25 hover:shadow-xl hover:shadow-champagne/35 hover:-translate-y-0.5 transition-all duration-300"
+          >
+            <span>Explore the Night ↓</span>
+          </a>
+
+          <a
+            href="#letter"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-roseAccent/75 hover:bg-roseAccent text-white border border-champagne/50 font-medium text-sm sm:text-base shadow-lg shadow-roseAccent/25 hover:-translate-y-0.5 transition-all duration-300"
+          >
+            <span>Read Your Letter 💌</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider max-w-5xl mx-auto"></div>
+
+    <!-- =========================================================================
+         2. EVENT DETAILS & ACTIVITIES (#events)
+         ========================================================================= -->
+    <section id="events" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 reveal-on-scroll">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="font-script text-4xl sm:text-5xl text-skyMist mb-1">Evening Program</p>
+        <h2 class="font-serifHeading text-4xl sm:text-5xl font-bold text-white tracking-tight">
+          Event Details &amp; Activities
+        </h2>
+      </div>
+
+      <!-- 2A: WHO CAN PARTICIPATE? -->
+      <div class="twilight-card rounded-2xl sm:rounded-3xl p-6 sm:p-8 mb-12 max-w-4xl mx-auto border-skyMist/35 relative overflow-hidden">
+        <div class="absolute -right-12 -top-12 w-44 h-44 rounded-full bg-skyMist/15 blur-2xl pointer-events-none"></div>
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-skyMist/15 border border-skyMist/40 flex items-center justify-center text-skyMist shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Participation</span>
+              <h3 class="font-serifHeading text-2xl sm:text-3xl font-bold text-white">
+                Who Can Participate?
+              </h3>
+            </div>
+          </div>
+
+          <ul class="space-y-2.5 text-sm sm:text-base text-periwinkle md:max-w-lg">
+            <li class="flex items-start gap-2.5">
+              <span class="text-champagne font-bold mt-0.5">+</span>
+              <span>Open to all students from <strong class="text-white font-semibold">Grades 9–12</strong>.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-champagne font-bold mt-0.5">+</span>
+              <span>Students are welcome to attend with a <strong class="text-white font-semibold">partner of their choice</strong>.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 2B: EVENT ACTIVITIES (5 Distinct Cards with Icons) -->
+      <div class="flex items-center justify-center gap-3 mb-8">
+        <span class="w-10 h-px bg-champagne/45"></span>
+        <h3 class="font-serifHeading text-2xl sm:text-3xl font-semibold tracking-wide text-champagneLight uppercase">
+          Event Activities
+        </h3>
+        <span class="w-10 h-px bg-champagne/45"></span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mb-16">
+        <!-- Activity 1: Couple Dance -->
+        <div class="twilight-card twilight-card-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-roseSoft/15 border border-roseSoft/40 text-roseSoft flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+            </div>
+            <h4 class="font-serifHeading text-2xl font-bold text-white mb-2">
+              Couple Dance
+            </h4>
+            <p class="text-sm sm:text-base text-periwinkle/85 leading-relaxed">
+              Sharing a slow, unforgettable dance together under the lights.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-white/10 text-xs text-champagne tracking-wider uppercase font-medium">
+            ✦ Romantic Highlight
+          </div>
+        </div>
+
+        <!-- Activity 2: Fun Dance Passing Game -->
+        <div class="twilight-card twilight-card-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-skyMist/15 border border-skyMist/40 text-skyMist flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+              </svg>
+            </div>
+            <h4 class="font-serifHeading text-2xl font-bold text-white mb-2">
+              Fun Dance Passing Game
+            </h4>
+            <p class="text-sm sm:text-base text-periwinkle/85 leading-relaxed">
+              High-energy laughs and lively music with everyone on the dance floor.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-white/10 text-xs text-champagne tracking-wider uppercase font-medium">
+            ✦ Group Fun
+          </div>
+        </div>
+
+        <!-- Activity 3: Runway Walk -->
+        <div class="twilight-card twilight-card-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-champagne/15 border border-champagne/45 text-champagneLight flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+              </svg>
+            </div>
+            <h4 class="font-serifHeading text-2xl font-bold text-white mb-2">
+              Runway Walk
+            </h4>
+            <p class="text-sm sm:text-base text-periwinkle/85 leading-relaxed">
+              Stepping into the spotlight side by side with confidence and grace.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-white/10 text-xs text-champagne tracking-wider uppercase font-medium">
+            ✦ Spotlight Showcase
+          </div>
+        </div>
+
+        <!-- Activity 4: Open Dance Session -->
+        <div class="twilight-card twilight-card-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-skyMist/15 border border-skyMist/40 text-skyMist flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h4 class="font-serifHeading text-2xl font-bold text-white mb-2">
+              Open Dance Session
+            </h4>
+            <p class="text-sm sm:text-base text-periwinkle/85 leading-relaxed">
+              Celebrating the night freely with friends, favorite songs, and joy.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-white/10 text-xs text-champagne tracking-wider uppercase font-medium">
+            ✦ Celebration
+          </div>
+        </div>
+
+        <!-- Activity 5: Prom King & Queen Selection -->
+        <div class="twilight-card twilight-card-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between sm:col-span-2 lg:col-span-2">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-champagne/25 to-roseAccent/20 border border-champagne/55 text-champagneLight flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l3-9 6 5 6-5 3 9H3zM4 20h16" />
+              </svg>
+            </div>
+            <h4 class="font-serifHeading text-2xl font-bold text-white mb-2">
+              Prom King &amp; Queen Selection
+            </h4>
+            <p class="text-sm sm:text-base text-periwinkle/85 leading-relaxed max-w-xl">
+              Crowning the standout couple of the evening based on elegance, connection, and stage presence.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-white/10 text-xs text-champagneLight tracking-wider uppercase font-medium">
+            ✦ Royal Crowning
+          </div>
+        </div>
+      </div>
+
+      <!-- 2C: PROM KING & QUEEN SELECTION CRITERIA CARD -->
+      <div class="twilight-card rounded-3xl p-6 sm:p-10 md:p-12 border-2 border-champagne/40 relative overflow-hidden mb-12">
+        <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-80 h-40 bg-skyMist/15 blur-3xl pointer-events-none"></div>
+
+        <div class="flex flex-col items-center text-center mb-8 sm:mb-10">
+          <div class="w-16 h-16 rounded-full bg-gradient-to-br from-champagne/25 to-roseAccent/35 border border-champagne/65 flex items-center justify-center text-champagneLight mb-4 shadow-lg">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 16l2.5-8.5L12 12l6.5-4.5L21 16H3zm1 3.5h16" />
+            </svg>
+          </div>
+
+          <p class="font-script text-4xl sm:text-5xl text-roseSoft mb-1">A Royal Tradition</p>
+          <h3 class="font-serifHeading text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight mb-4">
+            Prom King &amp; Queen Selection
+          </h3>
+          <p class="font-serifBody text-lg sm:text-xl text-periwinkle max-w-2xl leading-relaxed">
+            The Prom King and Prom Queen will be selected during the event based on the following criteria:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 max-w-3xl mx-auto">
+          <div class="rounded-2xl bg-white/[0.04] border border-champagne/35 px-5 py-4 sm:px-6 sm:py-5 flex items-center gap-4 hover:border-champagne/80 hover:bg-white/[0.08] transition-all">
+            <span class="w-10 h-10 rounded-full bg-champagne/15 border border-champagne/45 flex items-center justify-center text-champagneLight text-lg shrink-0">
+              ★
+            </span>
+            <span class="font-serifHeading text-xl sm:text-2xl font-semibold text-white">
+              Couple Dance Performance
+            </span>
+          </div>
+
+          <div class="rounded-2xl bg-white/[0.04] border border-champagne/35 px-5 py-4 sm:px-6 sm:py-5 flex items-center gap-4 hover:border-champagne/80 hover:bg-white/[0.08] transition-all">
+            <span class="w-10 h-10 rounded-full bg-champagne/15 border border-champagne/45 flex items-center justify-center text-champagneLight text-lg shrink-0">
+              ★
+            </span>
+            <span class="font-serifHeading text-xl sm:text-2xl font-semibold text-white">
+              Runway Walk
+            </span>
+          </div>
+
+          <div class="rounded-2xl bg-white/[0.04] border border-champagne/35 px-5 py-4 sm:px-6 sm:py-5 flex items-center gap-4 hover:border-champagne/80 hover:bg-white/[0.08] transition-all">
+            <span class="w-10 h-10 rounded-full bg-champagne/15 border border-champagne/45 flex items-center justify-center text-champagneLight text-lg shrink-0">
+              ★
+            </span>
+            <span class="font-serifHeading text-xl sm:text-2xl font-semibold text-white">
+              Chemistry Between Partners
+            </span>
+          </div>
+
+          <div class="rounded-2xl bg-white/[0.04] border border-champagne/35 px-5 py-4 sm:px-6 sm:py-5 flex items-center gap-4 hover:border-champagne/80 hover:bg-white/[0.08] transition-all">
+            <span class="w-10 h-10 rounded-full bg-champagne/15 border border-champagne/45 flex items-center justify-center text-champagneLight text-lg shrink-0">
+              ★
+            </span>
+            <span class="font-serifHeading text-xl sm:text-2xl font-semibold text-white">
+              Confidence
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2D: PROM RIBBON EXCHANGE SECTION -->
+      <div class="twilight-card rounded-3xl p-6 sm:p-10 md:p-12 border-skyMist/35">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-10 items-center">
+          <!-- Custom Decorative SVG: Two Wrists Tied With Crimson Red & Pure White Ribbons -->
+          <div class="md:col-span-5 flex justify-center">
+            <div class="relative w-60 h-60 sm:w-64 sm:h-64 rounded-full bg-gradient-to-b from-skyMist/15 to-roseAccent/15 border border-champagne/40 flex items-center justify-center shadow-inner">
+              <div class="absolute inset-3.5 rounded-full border border-dashed border-champagne/30"></div>
+              <svg class="w-48 h-48 sm:w-52 sm:h-52 drop-shadow-[0_12px_20px_rgba(0,0,0,0.5)]" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Two wrists tied with a crimson red ribbon and a pure white ribbon">
+                <!-- Left Wrist & Sleeve -->
+                <path d="M26 178 L66 132 L98 152 L66 204 Z" fill="#f3e8dc" stroke="#d4af37" stroke-width="1.2"/>
+                <path d="M18 188 L56 142 L92 164 L54 214 Z" fill="#fdfbf7" stroke="#e2d6c5" stroke-width="1.2"/>
+                <!-- Right Wrist & Sleeve -->
+                <path d="M214 178 L174 132 L142 152 L174 204 Z" fill="#f3e8dc" stroke="#d4af37" stroke-width="1.2"/>
+                <path d="M222 188 L184 142 L148 164 L186 214 Z" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+
+                <!-- Crimson Red Ribbon Around Left Wrist -->
+                <path d="M54 145 C68 152, 82 160, 94 166" stroke="#e11d48" stroke-width="6.5" stroke-linecap="round"/>
+                <!-- Crimson Bow Loops & Tails -->
+                <path d="M74 154 C54 128, 36 138, 48 156 C56 168, 68 160, 74 154 Z" fill="url(#crimsonRibbon)" stroke="#f3e5ab" stroke-width="1"/>
+                <path d="M74 154 C84 124, 106 130, 96 150 C90 162, 80 158, 74 154 Z" fill="url(#crimsonRibbon)" stroke="#f3e5ab" stroke-width="1"/>
+                <path d="M73 156 L56 186 L66 189 L76 158 Z" fill="url(#crimsonRibbon)"/>
+                <path d="M76 156 L92 186 L82 189 L73 158 Z" fill="url(#crimsonRibbon)"/>
+                <circle cx="74" cy="155" r="4.5" fill="#e11d48" stroke="#f3e5ab" stroke-width="1.2"/>
+
+                <!-- Pure White Ribbon Around Right Wrist -->
+                <path d="M186 145 C172 152, 158 160, 146 166" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+                <!-- Pure White Bow Loops & Tails -->
+                <path d="M166 154 C156 124, 134 130, 144 150 C150 162, 160 158, 166 154 Z" fill="url(#pureWhiteRibbon)" stroke="#d4af37" stroke-width="1"/>
+                <path d="M166 154 C186 128, 204 138, 192 156 C184 168, 172 160, 166 154 Z" fill="url(#pureWhiteRibbon)" stroke="#d4af37" stroke-width="1"/>
+                <path d="M165 156 L148 186 L158 189 L168 158 Z" fill="url(#pureWhiteRibbon)"/>
+                <path d="M168 156 L184 186 L174 189 L165 158 Z" fill="url(#pureWhiteRibbon)"/>
+                <circle cx="166" cy="155" r="4.5" fill="#ffffff" stroke="#d4af37" stroke-width="1.2"/>
+
+                <!-- Connecting Champagne Sparkle Arc Between Wrists -->
+                <path d="M96 120 Q120 96 144 120" stroke="#f3e5ab" stroke-width="1.5" stroke-dasharray="3 4" stroke-linecap="round"/>
+                <path d="M120 95 L122 101 L128 103 L122 105 L120 111 L118 105 L112 103 L118 101 Z" fill="#f3e5ab"/>
+
+                <defs>
+                  <linearGradient id="crimsonRibbon" x1="40" y1="125" x2="100" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#fb7185"/>
+                    <stop offset="50%" stop-color="#e11d48"/>
+                    <stop offset="100%" stop-color="#9f1239"/>
+                  </linearGradient>
+                  <linearGradient id="pureWhiteRibbon" x1="140" y1="125" x2="200" y2="190" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#ffffff"/>
+                    <stop offset="65%" stop-color="#f8fafc"/>
+                    <stop offset="100%" stop-color="#e2e8f0"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Ribbon Exchange Text -->
+          <div class="md:col-span-7 text-center md:text-left">
+            <p class="font-script text-4xl sm:text-5xl text-roseSoft mb-1">A Symbol of Together</p>
+            <h3 class="font-serifHeading text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight mb-4">
+              Prom Ribbon Exchange
+            </h3>
+
+            <p class="font-serifBody text-lg sm:text-xl text-periwinkle leading-relaxed mb-5">
+              On the day of Prom, each participant will exchange a ribbon with their partner.
+            </p>
+
+            <div class="inline-block px-4 py-2.5 rounded-xl bg-skyMist/15 border border-champagne/45 text-champagneLight text-xs sm:text-sm font-medium mb-6">
+              (Ribbons will be available from Student Council members starting December 14.)
+            </div>
+
+            <div class="pt-4 border-t border-skyMist/20">
+              <p class="font-serifBody italic text-lg sm:text-xl text-roseSoft">
+                “I already know whose wrist I want to tie my ribbon around.”
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-divider max-w-5xl mx-auto"></div>
+
+    <!-- =========================================================================
+         3. OUR MEMORIES — CURATED 6-PHOTO POLAROID GALLERY (#memories)
+         ========================================================================= -->
+    <section id="memories" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 reveal-on-scroll">
+      <!-- Section Heading -->
+      <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+        <span class="inline-block text-xs uppercase tracking-[0.24em] text-champagne font-semibold mb-2">
+          ✦ You &amp; Me ✦
+        </span>
+        <h2 class="font-serifHeading text-4xl sm:text-5xl md:text-6xl font-bold gold-gradient-text tracking-tight mb-3">
+          Our Memories
+        </h2>
+        <p class="font-serifBody text-lg sm:text-2xl text-periwinkle/95 leading-relaxed">
+          Little moments with you that mean everything to me
+        </p>
+      </div>
+
+      <!-- Curated 6-Photo Polaroid & Film-Strip Grid (3 cols desktop, 2 tablet, 1 mobile) -->
+      <div
+        id="memoriesGrid"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 sm:gap-8"
+      >
+        <!-- Rendered directly with all 6 pre-loaded photos -->
+      </div>
+
+      <p class="text-center text-xs sm:text-sm text-skyMist/80 mt-9">
+        Click any photo to view fullscreen, or tap any handwritten caption below a photo to edit it.
+      </p>
+    </section>
+
+    <div class="gold-divider max-w-5xl mx-auto"></div>
+
+    <!-- =========================================================================
+         4. INTERACTIVE 3D SEALED LETTER & SIDE KEEPSAKE PHOTO (#letter)
+         ========================================================================= -->
+    <section id="letter" class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-24 sm:py-24 reveal-on-scroll">
+      <!-- Section Title -->
+      <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+        <span class="inline-block text-xs uppercase tracking-[0.25em] text-champagne font-semibold mb-3">
+          ✦ Your Letter &amp; Keepsake ✦
+        </span>
+        <h2 class="font-serifHeading text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight">
+          Words From My Heart, Right Beside Us
+        </h2>
+      </div>
+
+      <!-- TWO-COLUMN SIDE-BY-SIDE LAYOUT -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- LEFT COLUMN (7 cols on desktop): 3D WAX-SEALED ENVELOPE & LETTER -->
+        <div class="lg:col-span-7 w-full">
+          <!-- STEP A: INTERACTIVE 3D WAX-SEALED ENVELOPE STAGE -->
+          <div id="envelopeStageContainer" class="twilight-card rounded-3xl p-6 sm:p-10 flex flex-col items-center text-center transition-all duration-700">
+            <p class="font-script text-4xl sm:text-5xl text-roseSoft mb-1">Sealed With Love</p>
+            <p class="font-serifBody text-base sm:text-lg text-periwinkle max-w-md mb-7">
+              Click the seal to open the letter I wrote just for you.
+            </p>
+
+            <div class="envelope-stage w-full flex justify-center mb-8">
+              <div
+                id="envelope"
+                role="button"
+                tabindex="0"
+                aria-label="Open sealed envelope addressed to Ankhmaa"
+                class="envelope-wrapper select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne rounded-2xl"
+              >
+                <div class="envelope-back"></div>
+                <div class="envelope-liner"></div>
+
+                <div class="envelope-peek-card px-4">
+                  <span class="font-script text-3xl text-roseAccent">Hi Ankhmaa,</span>
+                  <div class="w-16 h-px bg-champagne/65 my-2"></div>
+                  <p class="text-xs text-inkMuted italic">
+                    With all my heart...
+                  </p>
+                </div>
+
+                <div class="envelope-pocket-left"></div>
+                <div class="envelope-pocket-right"></div>
+                <div class="envelope-pocket-bottom"></div>
+                <div class="envelope-frame"></div>
+                <div class="envelope-flap"></div>
+
+                <!-- Crimson & Gold Wax Seal Stamped "A" -->
+                <div class="wax-seal" aria-hidden="true">
+                  <span class="font-serifHeading text-2xl sm:text-3xl font-bold text-champagneLight tracking-wider drop-shadow">
+                    A
+                  </span>
+                </div>
+
+                <!-- Handwritten Label on Envelope Front -->
+                <div class="envelope-recipient">
+                  <span class="inline-block px-5 py-1 rounded-full bg-creamPaper/95 border border-champagne/50 shadow-xs">
+                    <span class="font-script text-3xl text-ink tracking-wide">For Ankhmaa</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-3">
+              <button
+                id="openLetterBtn"
+                type="button"
+                class="group inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-roseAccent via-[#be123c] to-roseAccent text-white font-serifHeading text-lg sm:text-xl font-semibold tracking-wide border border-champagne/55 shadow-lg shadow-roseAccent/35 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 cursor-pointer"
+              >
+                <span>Click the seal to open</span>
+                <svg class="w-4 h-4 text-champagneLight transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+
+              <button
+                id="instantReadBtn"
+                type="button"
+                class="inline-flex items-center gap-1.5 px-4 py-3 rounded-full bg-white/5 hover:bg-white/10 text-champagneLight border border-skyMist/30 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
+              >
+                <span>Read Immediately</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP B: UNFOLDED CREAM-TEXTURED STATIONERY LETTER -->
+          <article
+            id="letterCardContainer"
+            class="letter-container hidden w-full"
+            aria-live="polite"
+          >
+            <div class="paper-texture stationery-border rounded-2xl sm:rounded-3xl p-4 sm:p-7 md:p-8 text-ink">
+              <div class="stationery-inner-frame rounded-xl sm:rounded-2xl px-5 py-7 sm:px-9 sm:py-10 relative">
+
+                <!-- Golden Corner Ornaments -->
+                <span class="absolute top-3 left-3 w-5 h-5 border-t-2 border-l-2 border-champagne rounded-tl-sm pointer-events-none"></span>
+                <span class="absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 border-champagne rounded-tr-sm pointer-events-none"></span>
+                <span class="absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 border-champagne rounded-bl-sm pointer-events-none"></span>
+                <span class="absolute bottom-3 right-3 w-5 h-5 border-b-2 border-r-2 border-champagne rounded-br-sm pointer-events-none"></span>
+
+                <!-- Top Re-Seal Envelope Bar -->
+                <div class="flex items-center justify-between mb-6">
+                  <span class="text-[11px] uppercase tracking-[0.2em] text-[#9a7b24] font-semibold">
+                    Personal Love Letter
+                  </span>
+                  <button
+                    id="closeEnvelopeBtn"
+                    type="button"
+                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium text-inkMuted hover:text-roseAccent bg-creamEdge border border-champagne/45 transition-colors cursor-pointer"
+                  >
+                    <span>Fold Back Into Envelope</span>
+                  </button>
+                </div>
+
+                <!-- Ornamental Heart Flourish -->
+                <div class="flex items-center justify-center gap-3 text-champagne mb-7">
+                  <span class="w-12 sm:w-20 h-px bg-champagne/65"></span>
+                  <svg class="w-5 h-5 fill-current text-roseAccent" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                  </svg>
+                  <span class="w-12 sm:w-20 h-px bg-champagne/65"></span>
+                </div>
+
+                <!-- EXACT VERBATIM LETTER TEXT -->
+                <div class="space-y-5 text-[17px] sm:text-[19px] leading-[1.82] text-ink font-serifBody">
+                  <p class="font-serifHeading text-2xl sm:text-3xl font-bold text-roseAccent tracking-tight">
+                    Hi Ankhmaa,
+                  </p>
+
+                  <p>
+                    I know you’ve been under a lot of pressure and feeling stressed lately with all your university applications. Getting everything together isn't easy, but I have zero doubt that all your hard work is going to pay off. No matter what happens, please don't give up—I’ll always be in your corner to support you however I can.
+                  </p>
+
+                  <p>
+                    I also wanted to apologize from the bottom of my heart for something else. I really regret not asking you to prom sooner. I’ve wanted to spend that special night with you so badly, and I'm truly sorry I didn't ask in time. If it's not too late, will you go to prom with me?
+                  </p>
+
+                  <p>
+                    I'm eagerly waiting for your reply. I love you.
+                  </p>
+                </div>
+
+                <!-- Signature Block -->
+                <div class="mt-8 sm:mt-10 pt-2 flex flex-col items-end text-right">
+                  <p class="font-serifBody italic text-lg sm:text-xl text-inkMuted mb-1">
+                    Yours always,
+                  </p>
+                  <div class="flex items-center gap-2">
+                    <span class="w-8 h-px bg-champagne/70"></span>
+                    <span
+                      id="senderNameField"
+                      contenteditable="true"
+                      spellcheck="false"
+                      title="Click to edit signature"
+                      class="inline-editable font-script text-4xl sm:text-5xl text-roseAccent px-2 py-0.5 cursor-text"
+                    >Yours forever ♥</span>
+                  </div>
+                </div>
+
+                <div class="gold-divider-dark my-8"></div>
+
+                <!-- INTERACTIVE RESPONSE BUTTONS -->
+                <div id="rsvpSection" class="text-center">
+                  <p class="font-script text-4xl text-roseAccent mb-1">
+                    Your Answer
+                  </p>
+                  <h3 class="font-serifHeading text-2xl sm:text-3xl font-bold text-ink mb-6">
+                    Will you go to prom with me?
+                  </h3>
+
+                  <div id="responseButtons" class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 relative min-h-[60px]">
+                    <!-- Primary Yes Button -->
+                    <button
+                      id="yesBtn"
+                      type="button"
+                      class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-roseAccent via-[#be123c] to-roseAccent text-white font-serifHeading text-lg sm:text-xl font-bold tracking-wide shadow-lg shadow-roseAccent/35 hover:shadow-xl hover:shadow-roseAccent/50 hover:scale-[1.03] active:scale-[0.99] transition-all duration-300 cursor-pointer z-10"
+                    >
+                      Yes, I'll go to prom with you! 💖
+                    </button>
+
+                    <!-- Secondary Playful Button -->
+                    <button
+                      id="maybeBtn"
+                      type="button"
+                      class="w-full sm:w-auto px-6 py-3 rounded-full bg-creamEdge text-inkMuted border border-champagne/55 font-sansBody text-sm sm:text-base font-medium hover:border-roseAccent/50 hover:text-roseAccent shadow-2xs cursor-pointer"
+                    >
+                      Let me think...
+                    </button>
+                  </div>
+
+                  <!-- Sweet Reassuring Message Display -->
+                  <p id="encouragingMsg" class="mt-4 text-base sm:text-lg italic font-serifBody text-roseAccent min-h-[26px] transition-opacity duration-300"></p>
+
+                  <!-- Glowing Celebratory Banner Revealed on "Yes" -->
+                  <div
+                    id="confirmationCard"
+                    class="hidden mt-6 p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#fff8f6] via-[#fff1f2] to-[#fefce8] border-2 border-champagne/75 shadow-lg text-center"
+                  >
+                    <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-roseAccent/15 text-roseAccent mb-3 shadow-inner">
+                      <span class="text-3xl">🥂</span>
+                    </div>
+                    <h4 class="font-serifHeading text-2xl sm:text-3xl font-bold text-roseAccent mb-2">
+                      She Said Yes! ✨
+                    </h4>
+                    <p class="font-serifBody text-lg sm:text-xl text-ink leading-relaxed max-w-md mx-auto font-medium">
+                      You just made me the happiest person! Can't wait for Prom with you, Ankhmaa! ✨💖
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- RIGHT COLUMN (5 cols on desktop): DEDICATED KEEPSAKE FRAME WITH 1000022165.jpg -->
+        <aside class="lg:col-span-5 w-full max-w-md mx-auto lg:sticky lg:top-24 pt-4">
+          <div class="relative">
+            <!-- Ornate Gold Paperclip Accent -->
+            <div class="absolute -top-6 left-1/2 -translate-x-1/2 z-20 pointer-events-none flex flex-col items-center">
+              <div class="gold-clip"></div>
+            </div>
+
+            <!-- Keepsake Polaroid / Portrait Frame -->
+            <div class="keepsake-frame relative">
+              <!-- Golden Corner Accents -->
+              <span class="absolute top-2.5 left-2.5 w-3.5 h-3.5 border-t border-l border-champagne pointer-events-none"></span>
+              <span class="absolute top-2.5 right-2.5 w-3.5 h-3.5 border-t border-r border-champagne pointer-events-none"></span>
+              <span class="absolute bottom-2.5 left-2.5 w-3.5 h-3.5 border-b border-l border-champagne pointer-events-none"></span>
+              <span class="absolute bottom-2.5 right-2.5 w-3.5 h-3.5 border-b border-r border-champagne pointer-events-none"></span>
+
+              <div class="text-center mb-3 pt-2">
+                <span class="text-[11px] uppercase tracking-[0.22em] text-[#9a7b24] font-semibold">
+                  ✦ Keepsake Portrait ✦
+                </span>
+              </div>
+
+              <!-- Pre-loaded Keepsake Photo: 1000022165.jpg -->
+              <div
+                id="keepsakePhotoTrigger"
+                role="button"
+                tabindex="0"
+                aria-label="View keepsake photo fullscreen"
+                class="keepsake-photo-box group cursor-pointer"
+              >
+                <img
+                  id="keepsakeImg"
+                  src="1000022165.jpg"
+                  alt="My favorite person — Ankhmaa"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+
+                <!-- Hover Fullscreen Badge -->
+                <div class="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-[#0b132b]/90 via-[#0b132b]/55 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <span class="px-3.5 py-1.5 rounded-full bg-champagne/95 text-twilight text-xs font-semibold shadow">
+                    View Fullscreen ✨
+                  </span>
+                </div>
+              </div>
+
+              <!-- Editable Handwritten Caption Below Photo -->
+              <div class="mt-4 text-center px-2">
+                <p
+                  id="keepsakeCaption"
+                  contenteditable="true"
+                  spellcheck="false"
+                  title="Click to edit caption"
+                  class="inline-editable font-script text-3xl sm:text-4xl text-ink leading-tight px-2 py-1 cursor-text"
+                >My favorite person ♥</p>
+                <p class="text-[11px] uppercase tracking-[0.2em] text-inkMuted mt-1">
+                  Tap photo to enlarge • Tap caption to edit
+                </p>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="relative z-10 border-t border-skyMist/20 py-8 text-center text-xs sm:text-sm text-periwinkle/80">
+    <p class="font-script text-3xl text-champagneLight mb-1">For Ankhmaa</p>
+    <p>Made with love, encouragement, and excitement for our magical Prom night.</p>
+  </footer>
+
+  <!-- Fullscreen Lightbox Modal With Next / Previous Navigation -->
+  <div
+    id="lightboxModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-[#060a17]/92 backdrop-blur-md p-4 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo Lightbox"
+  >
+    <div class="relative max-w-3xl w-full flex flex-col items-center">
+      <!-- Top Controls -->
+      <div class="w-full max-w-xl flex items-center justify-between mb-3">
+        <span id="lightboxCounter" class="text-xs uppercase tracking-[0.2em] text-champagneLight font-semibold">
+          1 / 7
+        </span>
+        <button
+          id="closeLightboxBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-champagneLight border border-champagne/40 text-sm font-medium transition-colors cursor-pointer"
+        >
+          <span>Close</span>
+          <span>✕</span>
+        </button>
+      </div>
+
+      <!-- Lightbox Polaroid Frame + Prev/Next Buttons -->
+      <div class="relative w-full max-w-xl flex items-center justify-center">
+        <button
+          id="prevPhotoBtn"
+          type="button"
+          aria-label="Previous photo"
+          class="absolute -left-2 sm:-left-12 z-20 w-10 h-10 rounded-full bg-twilight/90 hover:bg-champagne hover:text-twilight text-champagneLight border border-champagne/50 flex items-center justify-center shadow-lg transition-all cursor-pointer"
+        >
+          ‹
+        </button>
+
+        <div class="polaroid-card w-full">
+          <div class="film-sprockets mb-2 opacity-60"></div>
+          <div class="rounded-lg overflow-hidden bg-twilight max-h-[68vh] flex items-center justify-center">
+            <img
+              id="lightboxImage"
+              src=""
+              alt="Our Memory Fullscreen"
+              class="w-full h-auto max-h-[68vh] object-contain"
+            />
+          </div>
+          <div class="mt-4 text-center px-2">
+            <p id="lightboxCaption" class="font-script text-3xl sm:text-4xl text-ink"></p>
+          </div>
+          <div class="film-sprockets mt-3 opacity-60"></div>
+        </div>
+
+        <button
+          id="nextPhotoBtn"
+          type="button"
+          aria-label="Next photo"
+          class="absolute -right-2 sm:-right-12 z-20 w-10 h-10 rounded-full bg-twilight/90 hover:bg-champagne hover:text-twilight text-champagneLight border border-champagne/50 flex items-center justify-center shadow-lg transition-all cursor-pointer"
+        >
+          ›
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      /* =========================================================================
+         1. FLOATING GOLDEN STARDUST & SKY-BLUE SPARKLES
+         ========================================================================= */
+      const ambientLayer = document.getElementById('ambientLayer');
+      const toggleAnimBtn = document.getElementById('toggleAnimBtn');
+      const animIcon = document.getElementById('animIcon');
+      const animLabel = document.getElementById('animLabel');
+      let animationsPlaying = true;
+
+      function createStars() {
+        const count = window.innerWidth < 640 ? 28 : 52;
+        for (let i = 0; i < count; i++) {
+          const star = document.createElement('div');
+          const isGold = i % 2 === 0;
+          const size = Math.random() * 4 + 2;
+          const left = Math.random() * 100;
+          const top = Math.random() * 100;
+          const dur = (Math.random() * 6 + 5).toFixed(1);
+          const delay = (-Math.random() * 8).toFixed(1);
+
+          star.className = 'star-particle absolute rounded-full';
+          star.style.left = `${left}%`;
+          star.style.top = `${top}%`;
+          star.style.width = `${size}px`;
+          star.style.height = `${size}px`;
+          star.style.setProperty('--dur', `${dur}s`);
+          star.style.setProperty('--delay', `${delay}s`);
+
+          if (isGold) {
+            star.style.background = '#f3e5ab';
+            star.style.boxShadow = '0 0 8px rgba(212, 175, 55, 0.9)';
+          } else {
+            star.style.background = '#a2c4e8';
+            star.style.boxShadow = '0 0 8px rgba(162, 196, 232, 0.85)';
+          }
+          ambientLayer.appendChild(star);
+        }
+      }
+
+      createStars();
+
+      toggleAnimBtn.addEventListener('click', () => {
+        animationsPlaying = !animationsPlaying;
+        document.body.classList.toggle('animations-paused', !animationsPlaying);
+        toggleAnimBtn.setAttribute('aria-pressed', String(animationsPlaying));
+        if (animationsPlaying) {
+          animIcon.textContent = '✦';
+          animLabel.textContent = 'Stardust On';
+        } else {
+          animIcon.textContent = '❚❚';
+          animLabel.textContent = 'Stardust Off';
+        }
+      });
+
+      /* =========================================================================
+         2. SMOOTH SCROLL REVEAL OBSERVER
+         ========================================================================= */
+      const revealElements = document.querySelectorAll('.reveal-on-scroll');
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('revealed');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      revealElements.forEach((el) => revealObserver.observe(el));
+
+      /* =========================================================================
+         3. CURATED 6-PHOTO "OUR MEMORIES" GALLERY & LIGHTBOX NAVIGATION
+         ========================================================================= */
+      const galleryPhotos = [
+        {
+          src: '93d843dc-817c-452e-bab4-5ee06c3e2fb4-1_all_359.jpg',
+          caption: 'Favorite moments ♥',
+          tilt: '-1.5deg',
+        },
+        {
+          src: '1000000025.jpg',
+          caption: 'Always smiling with you',
+          tilt: '1.2deg',
+        },
+        {
+          src: '1000002931.jpg',
+          caption: 'One of my favorite days',
+          tilt: '-1.1deg',
+        },
+        {
+          src: '1000003774.jpg',
+          caption: 'Best company',
+          tilt: '1.4deg',
+        },
+        {
+          src: '1000003778.jpg',
+          caption: 'Unforgettable',
+          tilt: '-1.3deg',
+        },
+        {
+          src: '1000022166.jpg',
+          caption: 'So grateful for you',
+          tilt: '1.5deg',
+        },
+      ];
+
+      const keepsakePhotoItem = {
+        src: '1000022165.jpg',
+        caption: 'My favorite person ♥',
+      };
+
+      const memoriesGrid = document.getElementById('memoriesGrid');
+      const keepsakeCaptionEl = document.getElementById('keepsakeCaption');
+      const keepsakePhotoTrigger = document.getElementById('keepsakePhotoTrigger');
+
+      // Render the 6 pre-loaded Polaroid cards cleanly
+      galleryPhotos.forEach((photo, idx) => {
+        const card = document.createElement('div');
+        card.className = 'polaroid-card flex flex-col justify-between';
+        card.style.transform = `rotate(${photo.tilt})`;
+
+        const topSprocket = document.createElement('div');
+        topSprocket.className = 'film-sprockets mb-2 opacity-65';
+
+        const photoBox = document.createElement('div');
+        photoBox.className = 'polaroid-photo-box group cursor-pointer';
+        photoBox.setAttribute('role', 'button');
+        photoBox.setAttribute('tabindex', '0');
+        photoBox.setAttribute('aria-label', `View photo: ${photo.caption}`);
+
+        const img = document.createElement('img');
+        img.src = photo.src;
+        img.alt = photo.caption;
+        img.loading = 'lazy';
+        img.className = 'w-full h-full object-cover transition-transform duration-500 group-hover:scale-105';
+
+        const overlay = document.createElement('div');
+        overlay.className =
+          'absolute inset-x-0 bottom-0 p-2.5 bg-gradient-to-t from-[#0b132b]/85 via-[#0b132b]/45 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300';
+        overlay.innerHTML =
+          '<span class="px-3 py-1 rounded-full bg-champagne/95 text-twilight text-[11px] font-semibold shadow">View Fullscreen ✨</span>';
+
+        photoBox.append(img, overlay);
+        photoBox.addEventListener('click', () => openLightboxAt(idx));
+        photoBox.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openLightboxAt(idx);
+          }
+        });
+
+        const captionWrap = document.createElement('div');
+        captionWrap.className = 'mt-3.5 text-center px-1';
+
+        const captionEl = document.createElement('p');
+        captionEl.contentEditable = 'true';
+        captionEl.spellcheck = false;
+        captionEl.className =
+          'inline-editable font-script text-3xl text-ink leading-tight px-2 py-0.5 cursor-text';
+        captionEl.textContent = photo.caption;
+        captionEl.title = 'Click to edit caption';
+
+        captionEl.addEventListener('blur', () => {
+          const text = captionEl.textContent.trim();
+          galleryPhotos[idx].caption = text || photo.caption;
+          captionEl.textContent = galleryPhotos[idx].caption;
+        });
+        captionEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            captionEl.blur();
+          }
+        });
+
+        captionWrap.appendChild(captionEl);
+
+        const bottomSprocket = document.createElement('div');
+        bottomSprocket.className = 'film-sprockets mt-3 opacity-65';
+
+        card.append(topSprocket, photoBox, captionWrap, bottomSprocket);
+        memoriesGrid.appendChild(card);
+      });
+
+      // Keep side keepsake caption synced
+      keepsakeCaptionEl.addEventListener('blur', () => {
+        const text = keepsakeCaptionEl.textContent.trim();
+        keepsakePhotoItem.caption = text || 'My favorite person ♥';
+        keepsakeCaptionEl.textContent = keepsakePhotoItem.caption;
+      });
+      keepsakeCaptionEl.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          keepsakeCaptionEl.blur();
+        }
+      });
+
+      // Fullscreen Lightbox Logic (supports all 6 gallery photos + the 7th keepsake photo)
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxImage = document.getElementById('lightboxImage');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+      const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+      const prevPhotoBtn = document.getElementById('prevPhotoBtn');
+      const nextPhotoBtn = document.getElementById('nextPhotoBtn');
+
+      let currentLightboxIndex = 0;
+
+      function getAllPhotosList() {
+        return [...galleryPhotos, keepsakePhotoItem];
+      }
+
+      function updateLightboxView() {
+        const allPhotos = getAllPhotosList();
+        const item = allPhotos[currentLightboxIndex];
+        lightboxImage.src = item.src;
+        lightboxImage.alt = item.caption;
+        lightboxCaption.textContent = item.caption;
+        lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${allPhotos.length}`;
+      }
+
+      function openLightboxAt(index) {
+        const allPhotos = getAllPhotosList();
+        currentLightboxIndex = ((index % allPhotos.length) + allPhotos.length) % allPhotos.length;
+        updateLightboxView();
+        lightboxModal.classList.remove('hidden');
+        lightboxModal.classList.add('flex');
+      }
+
+      function closeLightbox() {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+        lightboxImage.src = '';
+      }
+
+      keepsakePhotoTrigger.addEventListener('click', () => openLightboxAt(galleryPhotos.length));
+      keepsakePhotoTrigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightboxAt(galleryPhotos.length);
+        }
+      });
+
+      prevPhotoBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openLightboxAt(currentLightboxIndex - 1);
+      });
+
+      nextPhotoBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openLightboxAt(currentLightboxIndex + 1);
+      });
+
+      closeLightboxBtn.addEventListener('click', closeLightbox);
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (lightboxModal.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') openLightboxAt(currentLightboxIndex - 1);
+        if (e.key === 'ArrowRight') openLightboxAt(currentLightboxIndex + 1);
+      });
+
+      /* =========================================================================
+         4. INTERACTIVE 3D WAX-SEALED ENVELOPE MECHANICS
+         ========================================================================= */
+      const envelope = document.getElementById('envelope');
+      const openLetterBtn = document.getElementById('openLetterBtn');
+      const instantReadBtn = document.getElementById('instantReadBtn');
+      const closeEnvelopeBtn = document.getElementById('closeEnvelopeBtn');
+      const envelopeStageContainer = document.getElementById('envelopeStageContainer');
+      const letterCardContainer = document.getElementById('letterCardContainer');
+      let isEnvelopeOpen = false;
+
+      function revealParchmentLetter(immediate = false) {
+        if (isEnvelopeOpen) return;
+        isEnvelopeOpen = true;
+
+        envelope.classList.add('is-open');
+        openLetterBtn.disabled = true;
+        openLetterBtn.classList.add('opacity-60', 'pointer-events-none');
+
+        const delay = immediate ? 80 : 880;
+        setTimeout(() => {
+          envelopeStageContainer.classList.add('hidden');
+          letterCardContainer.classList.remove('hidden');
+
+          void letterCardContainer.offsetWidth;
+          letterCardContainer.classList.add('is-visible');
+        }, delay);
+      }
+
+      function closeEnvelopeSequence() {
+        if (!isEnvelopeOpen) return;
+        isEnvelopeOpen = false;
+
+        letterCardContainer.classList.remove('is-visible');
+
+        setTimeout(() => {
+          letterCardContainer.classList.add('hidden');
+          envelopeStageContainer.classList.remove('hidden');
+
+          requestAnimationFrame(() => {
+            setTimeout(() => {
+              envelope.classList.remove('is-open');
+              openLetterBtn.disabled = false;
+              openLetterBtn.classList.remove('opacity-60', 'pointer-events-none');
+            }, 80);
+          });
+        }, 420);
+      }
+
+      envelope.addEventListener('click', () => revealParchmentLetter(false));
+      envelope.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          revealParchmentLetter(false);
+        }
+      });
+      openLetterBtn.addEventListener('click', () => revealParchmentLetter(false));
+      instantReadBtn.addEventListener('click', () => revealParchmentLetter(true));
+      closeEnvelopeBtn.addEventListener('click', closeEnvelopeSequence);
+
+      /* =========================================================================
+         5. INTERACTIVE RESPONSE BUTTONS ("YES" CELEBRATION & "LET ME THINK")
+         ========================================================================= */
+      const yesBtn = document.getElementById('yesBtn');
+      const maybeBtn = document.getElementById('maybeBtn');
+      const encouragingMsg = document.getElementById('encouragingMsg');
+      const confirmationCard = document.getElementById('confirmationCard');
+      const responseButtons = document.getElementById('responseButtons');
+
+      const sweetMessages = [
+        'Take all the time you need ✨',
+        "I'll be right here waiting for you 😊",
+        "Prom wouldn't be the same without you 💕",
+      ];
+
+      let thinkClickCount = 0;
+
+      maybeBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const message = sweetMessages[thinkClickCount % sweetMessages.length];
+        maybeBtn.textContent = message;
+        encouragingMsg.textContent = message;
+
+        const direction = thinkClickCount % 2 === 0 ? 1 : -1;
+        const shiftX = direction * (window.innerWidth < 640 ? 10 : 14);
+        maybeBtn.style.transform = `translateX(${shiftX}px)`;
+        setTimeout(() => {
+          maybeBtn.style.transform = 'translateX(0px)';
+        }, 320);
+
+        thinkClickCount++;
+      });
+
+      yesBtn.addEventListener('click', () => {
+        launchCelebrationBurst();
+        responseButtons.classList.add('hidden');
+        encouragingMsg.classList.add('hidden');
+        confirmationCard.classList.remove('hidden');
+
+        setTimeout(() => {
+          confirmationCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 120);
+      });
+
+      /* =========================================================================
+         6. FULL-SCREEN CELEBRATION PARTICLE BURST (Petals, Hearts & Gold Confetti)
+         ========================================================================= */
+      const canvas = document.getElementById('celebrationCanvas');
+      const ctx = canvas.getContext('2d');
+      let celebrationParticles = [];
+      let celebrationRunning = false;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      function drawHeart(ctx, x, y, size, color, rotation) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(rotation);
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        const topCurveHeight = size * 0.3;
+        ctx.moveTo(0, topCurveHeight);
+        ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+        ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.4, 0, size);
+        ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.4, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+        ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawPetal(ctx, x, y, size, color, rotation) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(rotation);
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(0, -size / 2);
+        ctx.bezierCurveTo(size / 2, -size / 3, size / 2, size / 3, 0, size / 2);
+        ctx.bezierCurveTo(-size / 2, size / 3, -size / 2, -size / 3, 0, -size / 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawSparkle(ctx, x, y, size, color, rotation) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(rotation);
+        ctx.fillStyle = color;
+        ctx.fillRect(-size * 0.5, -size * 0.28, size, size * 0.56);
+        ctx.restore();
+      }
+
+      function launchCelebrationBurst() {
+        const colors = ['#fda4af', '#e11d48', '#be123c', '#f3e5ab', '#d4af37', '#a2c4e8', '#ffffff'];
+        const shapes = ['petal', 'heart', 'sparkle'];
+        const count = window.innerWidth < 640 ? 130 : 200;
+
+        for (let i = 0; i < count; i++) {
+          const fromBurst = i < count * 0.65;
+          const startX = fromBurst
+            ? canvas.width * 0.5 + (Math.random() - 0.5) * 180
+            : Math.random() * canvas.width;
+          const startY = fromBurst
+            ? canvas.height * 0.65
+            : -20 - Math.random() * 180;
+
+          const angle = fromBurst
+            ? -Math.PI / 2 + (Math.random() - 0.5) * 2.3
+            : Math.PI / 2 + (Math.random() - 0.5) * 0.4;
+          const speed = fromBurst
+            ? Math.random() * 11 + 5
+            : Math.random() * 3.5 + 1.5;
+
+          celebrationParticles.push({
+            x: startX,
+            y: startY,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            gravity: 0.16 + Math.random() * 0.08,
+            drag: 0.985,
+            size: Math.random() * 11 + 8,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            shape: shapes[Math.floor(Math.random() * shapes.length)],
+            rotation: Math.random() * Math.PI * 2,
+            rotationSpeed: (Math.random() - 0.5) * 0.12,
+            swayPhase: Math.random() * Math.PI * 2,
+            alpha: 1,
+          });
+        }
+
+        if (!celebrationRunning) {
+          celebrationRunning = true;
+          animateCelebration();
+        }
+      }
+
+      function animateCelebration() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        for (let i = celebrationParticles.length - 1; i >= 0; i--) {
+          const p = celebrationParticles[i];
+          p.vx *= p.drag;
+          p.vy = p.vy * p.drag + p.gravity;
+          p.swayPhase += 0.05;
+          p.x += p.vx + Math.sin(p.swayPhase) * 0.75;
+          p.y += p.vy;
+          p.rotation += p.rotationSpeed;
+
+          if (p.y > canvas.height - 60) {
+            p.alpha -= 0.022;
+          }
+
+          if (p.alpha <= 0 || p.y > canvas.height + 40) {
+            celebrationParticles.splice(i, 1);
+            continue;
+          }
+
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          if (p.shape === 'heart') {
+            drawHeart(ctx, p.x, p.y, p.size, p.color, p.rotation);
+          } else if (p.shape === 'petal') {
+            drawPetal(ctx, p.x, p.y, p.size * 1.15, p.color, p.rotation);
+          } else {
+            drawSparkle(ctx, p.x, p.y, p.size * 0.9, p.color, p.rotation);
+          }
+        }
+
+        ctx.globalAlpha = 1;
+
+        if (celebrationParticles.length > 0) {
+          requestAnimationFrame(animateCelebration);
+        } else {
+          celebrationRunning = false;
+        }
+      }
+    });
+  </script>
+</body>
+</html>
